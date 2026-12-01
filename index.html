@@ -174,22 +174,49 @@
                     <div class="tl-dot"></div>
                     <div class="tl-card">
                         <div class="exp-card-header">
-                            <p class="exp-role">SmartInbox: Spam Detection</p>
-                            <span class="exp-period">Sep 2026</span>
+                            <p class="exp-role">In-House Legal Intelligence System</p>
+                            <span class="exp-period">Sep 2026 — Nov 2026</span>
                         </div>
 
-                        <p class="exp-company"><span>Python · Scikit-Learn · Pandas · TF-IDF</span></p>
+                        <p class="exp-company"><span>Python · PyTorch · LoRA/LoRMA · Knowledge Distillation</span></p>
 
                         <ul class="exp-bullets">
-                            <li>Developed a TF-IDF + Logistic Regression spam classifier over 73K+ messages using 1–4 gram features, achieving 97.58% test accuracy.</li>
-                            <li>Implemented a leakage-free train/validation/test pipeline, tuning regularization via validation accuracy before retraining on combined training data.</li>
-                            <li>Performed qualitative error analysis to identify challenging spam and ham classifications.</li>
+                            <li>Pretrained 4 Transformer architectures from scratch on legal text; scaled the best to a 140M-parameter LLaMA-style decoder (600M tokens, single 12 GB GPU).</li>
+                            <li>Implemented 10 PEFT methods (LoRMA, LoRA, adapters) and cross-tokenizer distillation; a 58M student beat its 140M teacher by up to 5.5%.</li>
+                            <li>Fine-tuned models for 6 legal NLP tasks (NER, judgment prediction, summarization, retrieval, etc.), reaching 0.78 macro-F1 on judgment prediction.</li>
                         </ul>
 
                         <div class="exp-tags">
                             <span class="tl-badge">Python</span>
-                            <span class="tl-badge">Scikit-Learn</span>
-                            <span class="tl-badge">Pandas</span>
+                            <span class="tl-badge">PyTorch</span>
+                            <span class="tl-badge">LoRA / LoRMA</span>
+                            <span class="tl-badge">Knowledge Distillation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tl-item" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="exp-card-header">
+                            <p class="exp-role">Agentic RAG Assistant for IIT Kanpur Academic Affairs Website</p>
+                            <span class="exp-period">Nov 2026</span>
+                        </div>
+
+                        <p class="exp-company"><span>Python · LangGraph · MCP · FAISS · Hugging Face Transformers</span></p>
+
+                        <ul class="exp-bullets">
+                            <li>Built a RAG pipeline over 62 pages and 84 PDFs (721 chunks) using BGE embeddings, FAISS and Qwen2.5-0.5B.</li>
+                            <li>Designed a 4-node LangGraph agent with a quality-check retry loop and memory; exposed 3 tools via an MCP server.</li>
+                            <li>Evaluated with an LLM-as-judge on relevance, faithfulness and completeness: 80% agreement within ±1 of human ratings.</li>
+                        </ul>
+
+                        <div class="exp-tags">
+                            <span class="tl-badge">Python</span>
+                            <span class="tl-badge">LangGraph</span>
+                            <span class="tl-badge">MCP</span>
+                            <span class="tl-badge">FAISS</span>
+                            <span class="tl-badge">Transformers</span>
                         </div>
                     </div>
                 </div>
