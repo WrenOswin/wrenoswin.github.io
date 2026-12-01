@@ -12,6 +12,7 @@
 
 html{
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
     font-size: 62.5%;
 }
 
@@ -154,6 +155,10 @@ section{
 
 .contact-item span {
     color: white;  
+}
+
+#projects {
+    scroll-margin-top: 90px;
 }
 
 #contact {
